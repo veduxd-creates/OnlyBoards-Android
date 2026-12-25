@@ -2,11 +2,9 @@
 
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- Internet permission -->
     <uses-permission
         android:name="android.permission.INTERNET" />
 
-    <!-- Storage permission for older Android versions -->
     <uses-permission
         android:name="android.permission.WRITE_EXTERNAL_STORAGE"
         android:maxSdkVersion="28" />
@@ -14,6 +12,8 @@
     <application
         android:allowBackup="true"
         android:label="OnlyBoards"
+        android:icon="@drawable/onlyboards_icon"
+        android:roundIcon="@drawable/onlyboards_icon"
         android:usesCleartextTraffic="false"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
 
